@@ -7,7 +7,7 @@ full GitHub project. Nothing personal appears on the page.
 
 Links:
 - Live dashboard: https://flights-ce.duckdns.org
-- GitHub repository: https://github.com/esst-prog2/Airplane-flight-data-viz
+- GitHub repository: https://github.com/sz-fenyves/Airplane-flight-data-viz
 
 ---
 
@@ -21,7 +21,7 @@ September 2026.
 
 **Primary button:** Open the live dashboard → (https://flights-ce.duckdns.org)
 
-**Secondary button:** See the code on GitHub → (https://github.com/esst-prog2/Airplane-flight-data-viz)
+**Secondary button:** See the code on GitHub → (https://github.com/sz-fenyves/Airplane-flight-data-viz)
 
 ## What you see (casual)
 
@@ -53,7 +53,7 @@ Want the details? The full project, design docs and SQL are on GitHub.
 ## Footer (calls to action)
 
 - Live dashboard → https://flights-ce.duckdns.org
-- GitHub repository → https://github.com/esst-prog2/Airplane-flight-data-viz
+- GitHub repository → https://github.com/sz-fenyves/Airplane-flight-data-viz
 
 ---
 
