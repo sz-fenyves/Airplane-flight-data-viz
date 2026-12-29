@@ -6,7 +6,7 @@ wants the live map, and a developer who wants a short technical taste before the
 full GitHub project. Nothing personal appears on the page.
 
 Links:
-- Live dashboard: https://flights-ce.duckdns.org
+- Live dashboard: https://flights-collection.streamlit.app
 - GitHub repository: https://github.com/sz-fenyves/Airplane-flight-data-viz
 
 ---
@@ -19,7 +19,7 @@ Links:
 warehouse that has been quietly recording the sky every two minutes since
 September 2026.
 
-**Primary button:** Open the live dashboard → (https://flights-ce.duckdns.org)
+**Primary button:** Open the live dashboard → (https://flights-collection.streamlit.app)
 
 **Secondary button:** See the code on GitHub → (https://github.com/sz-fenyves/Airplane-flight-data-viz)
 
@@ -52,7 +52,7 @@ Want the details? The full project, design docs and SQL are on GitHub.
 
 ## Footer (calls to action)
 
-- Live dashboard → https://flights-ce.duckdns.org
+- Live dashboard → https://flights-collection.streamlit.app
 - GitHub repository → https://github.com/sz-fenyves/Airplane-flight-data-viz
 
 ---

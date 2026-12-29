@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Central European Air Traffic</title>
-<meta name="description" content="A live map of the planes over Central Europe, backed by a data warehouse recording the sky every two minutes.">
+<meta name="description" content="A map of air traffic over Central Europe, from a data warehouse that recorded the sky every two minutes (September-December 2026).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -182,18 +182,18 @@
 
     <div class="wrap">
       <h1>The sky over Central Europe, on the record.</h1>
-      <p class="lede">A live map of the planes over Central Europe, backed by a data warehouse that has been quietly recording the sky every two minutes since September 2026.</p>
+      <p class="lede">A map of the planes over Central Europe, from a data warehouse that recorded the sky every two minutes, September to December 2026.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://flights-ce.duckdns.org" target="_blank" rel="noopener">
+        <a class="btn btn-primary" href="https://flights-collection.streamlit.app" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
-          Open the live dashboard
+          Open the dashboard
         </a>
         <a class="btn btn-ghost" href="https://github.com/sz-fenyves/Airplane-flight-data-viz" target="_blank" rel="noopener">
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
           See the code on GitHub
         </a>
       </div>
-      <div class="livedot"><i></i> Live now &middot; no login</div>
+      <div class="livedot"><i></i> A recorded history &middot; no login</div>
     </div>
   </section>
 
@@ -205,7 +205,7 @@
         <source src="promo.mp4" type="video/mp4">
         Your browser can&rsquo;t play this video. <a href="promo.mp4">Download it</a>.
       </video>
-      <p class="nologin">A stylized time-lapse of the real daily traffic pattern &mdash; explore the actual data on the <a href="https://flights-ce.duckdns.org" target="_blank" rel="noopener">live dashboard</a>.</p>
+      <p class="nologin">A stylized time-lapse of the real daily traffic pattern &mdash; explore the actual data on the <a href="https://flights-collection.streamlit.app" target="_blank" rel="noopener">dashboard</a>.</p>
     </div>
   </section>
 
@@ -213,12 +213,12 @@
     <div class="wrap">
       <h2>What you see</h2>
       <p class="sub">Pick any day and explore the sky over Central Europe.</p>
-      <a class="shot" href="https://flights-ce.duckdns.org" target="_blank" rel="noopener">
+      <a class="shot" href="https://flights-collection.streamlit.app" target="_blank" rel="noopener">
         <span class="bar">
-          <span class="url">flights-ce.duckdns.org</span>
-          <span class="open">open live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="url">flights-collection.streamlit.app</span>
+          <span class="open">open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
         </span>
-        <img src="dashboard.png" width="1867" height="802" loading="lazy" alt="The live dashboard: a hexagon traffic-density map over Central Europe, with a daily-presence curve and collection-coverage strip.">
+        <img src="dashboard.png" width="1867" height="802" loading="lazy" alt="The dashboard: a hexagon traffic-density map over Central Europe, with a daily-presence curve and collection-coverage strip.">
       </a>
       <ul class="see">
         <li>
@@ -247,7 +247,7 @@
       <h2>Under the hood</h2>
       <p class="sub">The map is the easy part. Behind it is a small data-engineering pipeline.</p>
       <div class="hood">
-        <div class="row"><div class="k">Continuous collection</div><div class="v">Polls the live OpenSky feed <b>every 2 minutes</b> over a fixed Central European box, landing every snapshot. A day not collected is lost for good.</div></div>
+        <div class="row"><div class="k">Continuous collection</div><div class="v">Polled the OpenSky feed <b>every 2 minutes</b> over a fixed Central European box, landing every snapshot. A day not collected is lost for good.</div></div>
         <div class="row"><div class="k">Cleaned and organized</div><div class="v">Raw snapshots are validated into a staging layer, then stitched into flights.</div></div>
         <div class="row"><div class="k">Star-schema warehouse</div><div class="v">A Kimball dimensional model in <b>PostgreSQL</b> (facts + dimensions), <span class="num">7.7M+</span> position rows, rebuilt <b>hourly</b>.</div></div>
         <div class="row"><div class="k">Stack</div><div class="v">Python, PostgreSQL, Docker; served by FastAPI + Streamlit behind Caddy / HTTPS on a small VPS.</div></div>
@@ -260,9 +260,9 @@
     <div class="wrap">
       <h2>See what was in the air.</h2>
       <div class="cta">
-        <a class="btn btn-primary" href="https://flights-ce.duckdns.org" target="_blank" rel="noopener">
+        <a class="btn btn-primary" href="https://flights-collection.streamlit.app" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
-          Open the live dashboard
+          Open the dashboard
         </a>
         <a class="btn btn-ghost" href="https://github.com/sz-fenyves/Airplane-flight-data-viz" target="_blank" rel="noopener">GitHub repository</a>
       </div>
@@ -272,7 +272,7 @@
 
 <footer>
   <div class="wrap">
-    <span>Built as a data-engineering project, kept running live.</span>
+    <span>Built as a data-engineering project; now a frozen record, September-December 2026.</span>
     <span class="num">bbox 45&ndash;50&deg;N &middot; 12&ndash;23&deg;E</span>
   </div>
 </footer>
